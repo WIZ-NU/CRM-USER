@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "92499342581",
+    "firebase_url": "https://crm-app-215ed-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "crm-app-215ed",
+    "storage_bucket": "crm-app-215ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92499342581:android:7732dc2e65dadfcb0601bc",
+        "android_client_info": {
+          "package_name": "com.example.crm_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDF0piMem_kDLsZ8Q-lZk0yHaFLynutofY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92499342581:android:a6ce2374debf37cb0601bc",
+        "android_client_info": {
+          "package_name": "com.example.crm_user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDF0piMem_kDLsZ8Q-lZk0yHaFLynutofY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
